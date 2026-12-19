@@ -10,6 +10,10 @@ import { CTA } from "@/components/sections/CTA";
 import { Footer } from "@/components/sections/Footer";
 import { site } from "@/lib/site";
 
+export const metadata = {
+  alternates: { canonical: "https://foamcollege.com/" },
+};
+
 const homeFAQs = [
   {
     question: "Does FoamCollege sell or run a certification course?",
