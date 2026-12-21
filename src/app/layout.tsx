@@ -51,8 +51,6 @@ const orgSchema = {
   description:
     "A neutral navigator for spray foam applicator certification, recertification, and state licensing requirements — backed by Contractors Choice Agency.",
   url: site.url,
-  telephone: site.phoneDigits,
-  email: site.email,
   address: {
     "@type": "PostalAddress",
     streetAddress: site.address.street,

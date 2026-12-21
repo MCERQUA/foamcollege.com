@@ -3,9 +3,6 @@ export const site = {
   tagline: "Your Guide to Spray Foam Certification, Recertification & State Licensing",
   domain: "foamcollege.com",
   url: "https://www.foamcollege.com",
-  phone: "844-967-5247",
-  phoneDigits: "+18449675247",
-  email: "josh@contractorschoiceagency.com",
   address: {
     street: "12220 E Riggs Rd",
     city: "Chandler",
